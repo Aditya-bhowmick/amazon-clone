@@ -1,0 +1,259 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #e3e6e6;
+}
+
+/* Utility */
+.border {
+  border: 1.5px solid transparent;
+}
+.border:hover {
+  border: 1.5px solid white;
+}
+
+/* Navbar */
+.navbar {
+  height: 60px;
+  background-color: #0f1111;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.nav-logo {
+  height: 50px;
+  width: 100px;
+}
+
+.logo {
+  background-image: url("logo.jpg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 50px;
+  width: 100%;
+}
+
+/* Address */
+.nav-adress {
+  padding: 5px;
+}
+
+.par1 {
+  font-size: 0.75rem;
+  color: #cccccc;
+}
+
+.par2 {
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.adress-icon {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Search */
+.searchbutton {
+  display: flex;
+  width: 600px;
+  height: 40px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.searchbutton:hover {
+  outline: 2px solid orange;
+}
+
+.select {
+  width: 50px;
+  border: none;
+  background-color: #f3f3f3;
+}
+
+.input {
+  width: 100%;
+  font-size: 1rem;
+  border: none;
+  padding: 8px;
+}
+
+.searchsymbol {
+  width: 45px;
+  background-color: #febd68;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  color: #0f1111;
+}
+
+/* Sign in / Orders */
+.firstsing {
+  font-size: 0.75rem;
+}
+
+.secondsing {
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+/* Cart */
+.cart {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+}
+
+.cart i {
+  font-size: 1.5rem;
+  margin-right: 5px;
+}
+
+/* Panel */
+.panel {
+  height: 40px;
+  background-color: #222f3d;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+.panelall {
+  padding: 8px;
+  margin-left: 10px;
+}
+
+.paneloption {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.paneloption p {
+  margin-left: 15px;
+  font-size: 0.85rem;
+}
+
+/* Panel 2 */
+.panel2 {
+  background-color: #f7f7f7;
+  padding: 10px 20px;
+}
+
+.panel2option {
+  display: flex;
+  gap: 20px;
+}
+
+.options {
+  font-size: 0.9rem;
+  color: #0f1111;
+}
+
+/* Hero Image */
+.imageclass {
+  height: 300px;
+  background-image: url("image1.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Shop Section */
+.shopsite {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  margin-top: 20px;
+}
+
+.box {
+  background-color: white;
+  width: 23%;
+  margin-bottom: 20px;
+  padding: 15px;
+}
+
+.boxcontent h2 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.boximage {
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 10px;
+}
+
+.boxcontent p {
+  color: #007185;
+  cursor: pointer;
+}
+
+/* Footer */
+.fotterpanel {
+  background-color: #37475a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.fotterpane2 {
+  background-color: #222f3d;
+  color: white;
+  display: flex;
+  justify-content: space-evenly;
+  padding: 30px 0;
+}
+
+.fotterpane2 ul {
+  list-style: none;
+}
+
+.fotterpane2 p {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.fotterpane2 a {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+  color: #dddddd;
+}
+
+.fotterpanel3 {
+  background-color: #222f3d;
+  border-top: 0.5px solid #3a4553;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.fotterpanel4 {
+  background-color: #131a22;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.pages a {
+  margin: 0 10px;
+  font-size: 0.8rem;
+}
+
+.copywrite {
+  margin-top: 8px;
+  font-size: 0.75rem;
+}
